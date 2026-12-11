@@ -3,9 +3,11 @@
 alias ..='cd ..';
 alias ...='cd ../..';
 alias c-='cd -';
-alias cpi="cd packages/lib";
-alias cpe="cd packages/example";
-alias cpc="cd packages/core";
+# cd to packages/<name> in current git repo
+_cd_pkg() { cd "$(git rev-parse --show-toplevel)/packages/$1"; };
+alias cpi='_cd_pkg lib';
+alias cpe='_cd_pkg example';
+alias cpc='_cd_pkg core';
 
 
 # base dir
