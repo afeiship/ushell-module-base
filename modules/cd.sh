@@ -8,6 +8,8 @@ _cd_pkg() { cd "$(git rev-parse --show-toplevel)/packages/$1"; };
 alias cpi='_cd_pkg lib';
 alias cpe='_cd_pkg example';
 alias cpc='_cd_pkg core';
+alias cpc='cd client';
+alias cps='cd server';
 
 
 # base dir
