@@ -1,6 +1,6 @@
 {
   "name": "@jswork/ushell-module-base",
-  "version": "1.0.93",
+  "version": "1.0.94",
   "description": "Unix like shell base module.",
   "main": "index.sh",
   "repository": {
