@@ -2,7 +2,7 @@
 
 bakup() {
   (
-    cd ~/github/macos-backup/ &&
+    cd ~/github/afeiship/macos-backup/ &&
     git add . &&
     claude-ai commit --push
   )
